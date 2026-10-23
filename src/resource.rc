@@ -1,0 +1,29 @@
+#include <windows.h>
+1 ICON "..\\icon.ico"
+1 24 "app.manifest"
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,0,0,0
+ PRODUCTVERSION 2,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404b0"
+  BEGIN
+   VALUE "CompanyName", "duzm"
+   VALUE "FileDescription", "MiniTomato - Native Pomodoro Timer"
+   VALUE "FileVersion", "2.0.0.0"
+   VALUE "InternalName", "MiniTomato"
+   VALUE "LegalCopyright", "Copyright (c) 2025 ZM"
+   VALUE "OriginalFilename", "MiniTomato.exe"
+   VALUE "ProductName", "MiniTomato"
+   VALUE "ProductVersion", "2.0.0.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x804, 1200
+ END
+END

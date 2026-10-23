@@ -1,5 +1,4 @@
 build/
 dist/
-*.spec
-.venv/
-__pycache__/
+.vs/
+out/
